@@ -1,1 +1,1 @@
-Welcome to the rubycas-server wiki!
+See http://code.google.com/p/rubycas-server/w/list for RubyCAS-Server's Google Code wiki.
