@@ -1,1 +1,1 @@
-See [[http://code.google.com/p/rubycas-server/w/list]] for RubyCAS-Server's Google Code wiki.
+The "RubyCAS-Server Wiki":http://code.google.com/p/rubycas-server/ resides on <b>Google Code</b>.
