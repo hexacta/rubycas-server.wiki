@@ -1,1 +1,22 @@
 The "RubyCAS-Server Wiki":http://code.google.com/p/rubycas-server/ resides on <b>Google Code</b>.
+
+* "Quick start":Quick_Start
+
+h3. How to's:
+
+* "How to install":Installation
+* "How to use localization":Localization
+* "How to configure":Configuration
+* "How to customize":Customizing
+
+h3. Scenarios:
+
+* Company Intranet
+* Public Website
+* Web-Based Portal
+* Web Services
+
+h3. Contribute:
+
+* Source code
+* Translation
