@@ -13,7 +13,7 @@ h3. How to's:
 
 h3. FAQ:
 
-* "What is different between CAS and OpenID?":"OpenID"
+* "What is different between CAS and OpenID?":OpenID
 
 h3. Scenarios:
 
