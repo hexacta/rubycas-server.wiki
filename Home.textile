@@ -11,6 +11,10 @@ h3. How to's:
 * "How to configure":Configuration
 * "How to customize":Customizing
 
+h3. FAQ:
+
+* "What is different between CAS and OpenID?":"OpenID"
+
 h3. Scenarios:
 
 * Company Intranet
