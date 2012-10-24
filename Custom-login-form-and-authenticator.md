@@ -106,7 +106,8 @@ require 'casserver/authenticators/ldap'
 class MyCustomAuthenticator < CASServer::Authenticators::LDAP
 
   def validate(credentials)
-    org = credentials[:organization]
+    #org = credentials[:organization] # NOTE: it was reported that this no longer works; use the line below
+    org = credentials[:request]['rack.request.form_hash']['organization']
     @options[:ldap][:base] = "o=#{org},dc=example,dc=net"
     super
   end
