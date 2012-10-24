@@ -33,6 +33,8 @@ You can leave most of the settings in config.yml at their defaults, but a few th
 * `database`: The database settings need to be entered up for your database server. The options here are self-explanatory, but you can check the [ActiveRecord](http://ar.rubyonrails.com/classes/ActiveRecord/Base.html#M000425) documentation for details.
 * `authenticator`: Finally, you'll have to configure the back-end authenticator against which RubyCAS-Server validates usernames and passwords. Keep in mind that the CAS server does not maintain its own list of users -- it uses some pre-existing data source of your choice. Several example authenticator configurations are included in the `config.yml` file. Pick the one best suited for your needs and uncomment it (by removing the # at the beginning of each line). Your web application probably already has a SQL table with usernames and passwords, so using this existing database may be the simplest choice (if so, uncomment and modify the "SQL Authentication" section in the default `config.yml`). Other possible methods include LDAP, ActiveDirectory (via LDAP), or writing your own custom authenticator.
 
+See the [[Customizing] wiki page if you're interested in changing how your RubyCAS-Server looks.
+
 # Running
 
 Now that you have RubyCAS-Server configured, you should be able to start it up. Since by default RubyCAS-Server writes to some system directories (for example logging to `/var/log/casserver.log`), you will have to launch it as root. Try `sudo rubycas-server` in your shell prompt. You should get output roughly like this:
