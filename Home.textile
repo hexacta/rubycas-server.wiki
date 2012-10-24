@@ -1,6 +1,4 @@
-The "RubyCAS-Server Wiki":http://code.google.com/p/rubycas-server/ resides on <b>Google Code</b>.
-
-(Apologies for the broken links. We're in the process of moving the Wiki off Google Code and into GitHub. Please refer to the "Wiki on Google Code":http://code.google.com/p/rubycas-server/ for now.)
+➭ We're in the process of moving the RubyCAS-Server Wiki to GitHub. In the meantime, you might be able to find additional information on the old "Google Code":http://code.google.com/p/rubycas-server/ wiki.
 
 * "Overview":wiki/Overview
 * "Quick start":wiki/Quick_Start
