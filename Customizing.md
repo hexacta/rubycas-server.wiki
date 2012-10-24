@@ -12,3 +12,10 @@ However, themes only provide customization via CSS. If you need more control (cu
 custom_views: /path/to/custom/views
 ```
 
+Finally, you can also tell RubyCAS-Server to use a different `public` directory. All static files -- images, themes, JavaScript, CSS, etc. -- will be served from here:
+
+```
+public_dir: /path/to/custom/public
+```
+
+Note that the `public_dir` option doesn't apply to templates. These will be compiled from the standard `views` directory or from your `custom_views`.
