@@ -86,10 +86,7 @@ If you also want a "Logout" link:
 
 By default RubyCAS-Server runs using the built-in WEBrick web server. This works out of the box with minimal configuration, but since WEBrick is implemented entirely in Ruby, it's performance in high-load situation may not be up to par.
 
-Apache + Phusion Passenger
-
-One high-performance solution is to run RubyCAS-Server under using the Phusion Passenger module for Apache or nginx. 
-For detailed instructions see [[Deploying Under Phusion Passenger]].
+One high-performance solution is to run RubyCAS-Server under using the Phusion Passenger module for Apache or nginx. For detailed instructions see [[Deploying Under Passenger]].
 
 
 ## Scenario 3: Web Based Portal
