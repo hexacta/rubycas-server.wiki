@@ -4,9 +4,7 @@ Localization in RubyCAS-Server is implemented using [r18n](https://github.com/ai
 
 Check https://github.com/rubycas/rubycas-server/tree/master/locales for an up-to-date list of all available localizations. The server should auto-detect the user's preferred language based on headers submitted by their browser. 
 
-Many of the included localizations are machine translated, so the quality of the translation probably isn't very good.  If you would like to submit corrections or additional translations please see:
-
-[[How To Contribue Translations]]
+Many of the included localizations are machine translated, so the quality of the translation probably isn't very good.  If you would like to submit corrections, please fork the RubyCAS-Server GitHub repository, make your changes, and submit a Pull Request.
 
 
 ### Thanks
