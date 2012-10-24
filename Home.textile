@@ -8,7 +8,7 @@ h3. How to's:
 * "How to install and configure":wiki/Installation
 * "How to use localization":wiki/Localization
 * "How to customize":wiki/Customizing
-* "Deploying for Production":wiki
+* "Deploying for Production":wiki/Deploying-Under-Passenger
 
 h3. FAQ:
 
