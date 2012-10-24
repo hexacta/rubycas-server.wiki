@@ -10,7 +10,7 @@ h3. How to's:
 * "How to customize the login page":wiki/Customizing
 * "How to deploying for production":wiki/Deploying-Under-Passenger
 * "How to send extra user attributes to clients":wiki/Extra-user-attributes
-* "How to use the encrypted SQL authenticator":http://code.google.com/p/rubycas-server/wiki/UsingTheSQLEncryptedAuthenticator
+* "How to use the encrypted SQL authenticator":http://code.google.com/p/rubycas-server/wiki/UsingTheSQLEncryptedAuthenticator *(somewhat out of date)*
 
 h3. FAQ:
 
