@@ -2,20 +2,20 @@ The "RubyCAS-Server Wiki":http://code.google.com/p/rubycas-server/ resides on <b
 
 (Apologies for the broken links. We're in the process of moving the Wiki off Google Code and into GitHub. Please refer to the "Wiki on Google Code":http://code.google.com/p/rubycas-server/ for now.)
 
-* "Overview":Overview
-* "Quick start":Quick_Start
+* "Overview":wiki/Overview
+* "Quick start":wiki/Quick_Start
 
 h3. How to's:
 
-* "How to install":Installation
-* "How to use localization":Localization
-* "How to configure":Configuration
-* "How to customize":Customizing
+* "How to install":wiki/Installation
+* "How to use localization":wiki/Localization
+* "How to configure":wiki/Configuration
+* "How to customize":wiki/Customizing
 
 h3. FAQ:
 
-* "What is different between CAS and OpenID?":CAS-vs.-OpenID
-* "Why is the login page coming up blank when loaded in an IFRAME?":Loading-in-an-IFRAME
+* "What is different between CAS and OpenID?":wiki/CAS-vs.-OpenID
+* "Why is the login page coming up blank when loaded in an IFRAME?":wiki/Loading-in-an-IFRAME
 
 h3. Scenarios:
 
