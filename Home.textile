@@ -1,4 +1,4 @@
-➭ We're in the process of moving the RubyCAS-Server Wiki to GitHub. In the meantime, you might be able to find additional information on the old "Google Code":http://code.google.com/p/rubycas-server/ wiki.
+➭ **We're in the process of moving the RubyCAS-Server Wiki to GitHub. In the meantime, you might be able to find additional information on the old "Google Code":http://code.google.com/p/rubycas-server/ wiki.**
 
 * "Overview":wiki/Overview
 * "Quick start":wiki/Quick_Start
