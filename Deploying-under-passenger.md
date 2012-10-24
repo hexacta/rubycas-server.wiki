@@ -12,7 +12,7 @@ Set up a virtual host entry in Apache for RubyCAS-Server (as shown in the exampl
 
 By default the CAS server log is under /var/log/casserver.log, but you can change this location in your `config.yml` file. If you run into problems, first consult your Apache `error_log` file and then the `casserver.log`.
 
-#### Example Apache vhost config
+###### Example Apache vhost config
 ```
 Listen 443
 <VirtualHost *:443>
@@ -35,7 +35,7 @@ Listen 443
 
 ### nginx
 
-#### Example nginx config
+###### Example nginx config
 
 ```
 server {
