@@ -46,7 +46,7 @@ Notice the `extra_attributes` option. This specifies the additional entry fields
 
 #### Other Authenticators
 
-To see how the extra_attributes data is populated in authenticators code, see the SQL authenticator source. The basic idea is to fill the `@extra_attributes` instance variable within your `validate()` call. The server will then automatically serialize this data and pass it on in its validation response to the CAS client.
+To see how the extra_attributes data is populated in authenticators code, see the (SQL authenticator)[https://github.com/rubycas/rubycas-server/blob/master/lib/casserver/authenticators/sql.rb] source. The basic idea is to fill the `@extra_attributes` instance variable within your `validate()` call. The server will then automatically serialize this data and pass it on in its validation response to the CAS client.
 
 ### Further Information
 
