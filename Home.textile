@@ -15,6 +15,7 @@ h3. FAQ:
 
 * "What is different between CAS and OpenID?":wiki/CAS-vs.-OpenID
 * "Why is the login page coming up blank when loaded in an IFRAME?":wiki/Loading-in-an-IFRAME
+* "How do I show a different login page based on query parameters?":wiki/Custom-Login-Form-And-Authenticator
 
 h3. Scenarios:
 
