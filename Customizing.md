@@ -19,3 +19,8 @@ public_dir: /path/to/custom/public
 ```
 
 Note that the `public_dir` option doesn't apply to templates. These will be compiled from the standard `views` directory or from your `custom_views`.
+
+
+### Advanced Customizatoin
+
+See [this FAQ question](wiki/Custom-Login-Form-And-Authenticator) for detailed information and examples on integrating a custom authenticator with customized templates.
