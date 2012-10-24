@@ -15,7 +15,7 @@ h3. How to's:
 h3. FAQ:
 
 * "What is different between CAS and OpenID?":CAS-vs.-OpenID
-* "Why is the login page coming up blank when loaded in an IFRAME?":[Loading-in-an-IFRAME]
+* "Why is the login page coming up blank when loaded in an IFRAME?":Loading-in-an-IFRAME
 
 h3. Scenarios:
 
