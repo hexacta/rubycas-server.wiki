@@ -47,7 +47,7 @@ Have a look at **Scenario 1** above and the [installation guide](Installation) f
 
 When you come to configuring the CAS client, you'll want to use the gateway option. For a Rails application, you would do something like the following:
 
-##### Rails 3 and later (using rubycas-client-rails)
+###### Rails 3 and later (using rubycas-client-rails)
 ```ruby
 class MyController < ApplicationController
   before_filter RubyCAS::GatewayFilter, :only => :index
@@ -55,7 +55,7 @@ class MyController < ApplicationController
 end
 ```
 
-##### Rails 2.x
+###### Rails 2.x
 ```ruby
 class MyController < ApplicationController
   before_filter CASClient::Frameworks::Rails::GatewayFilter, :only => :index
