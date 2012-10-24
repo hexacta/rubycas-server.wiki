@@ -7,7 +7,7 @@ h3. How to's:
 
 * "How to install and configure":wiki/Installation
 * "How to use localization":wiki/Localization
-* "How to customize":wiki/Customizing
+* "How to customize the login page":wiki/Customizing
 * "How to deploying for production":wiki/Deploying-Under-Passenger
 * "How to send extra user attributes to clients":wiki/Extra-user-attributes
 
