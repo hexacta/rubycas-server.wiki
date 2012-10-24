@@ -7,7 +7,7 @@
 
 ## Quickstart
 
-➭ ** See the [[Quick Start]] page to get up and running quickly.**
+➭ **See the [[Quick Start]] page to get up and running quickly.**
 
 ➭ **All configuration options are documented inside the annotated [config.example.yml](https://github.com/rubycas/rubycas-server/blob/master/config/config.example.yml) configuration file.**
 
