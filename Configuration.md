@@ -95,4 +95,4 @@ However, for this to work, we have to make sure that we have a session started B
 
 Once authenticated, as with the Rails filter, the user's username should be available at `$SESSION['casfilteruser']`.
 
-To log out, simply go to any protected page with &logout added to the URI.
+To log out, simply go to any protected page with `&logout` added to the URI.
