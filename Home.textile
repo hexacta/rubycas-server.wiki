@@ -2,6 +2,8 @@
 
 * "Overview":wiki/Overview
 * "Quick start":wiki/Quick-Start
+* "Usage Scenarios":wiki/Usage-Scenarios
+
 
 h3. How to's:
 
@@ -17,13 +19,6 @@ h3. FAQ:
 * "What is different between CAS and OpenID?":wiki/CAS-vs.-OpenID
 * "Why is the login page coming up blank when loaded in an IFRAME?":wiki/Loading-in-an-IFRAME
 * "How do I show a different login page based on query parameters?":wiki/Custom-Login-Form-And-Authenticator
-
-h3. Scenarios:
-
-* Company Intranet
-* Public Website
-* Web-Based Portal
-* Web Services
 
 h3. Contribute:
 
