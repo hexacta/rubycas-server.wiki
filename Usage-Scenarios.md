@@ -2,7 +2,7 @@ There are many ways to make use of the CAS architecture. CAS can be used as a ba
 
 This page describes some of the more common usage scenarios and explains how to implement them using RubyCAS-Server. When discussing the client side of the CAS equation, we often refer to RubyCAS-Client, however any full-featured CAS client can be used (this should be true for the CAS server as well).
 
-Before looking at any of these scenarios, you should have a look at the basic configuration guide for RubyCAS-Server. The various configurations described below assume that you already have a basic RubyCAS-Server up and running and are ready to start thinking about how to integrate it with other applications and services.
+Before looking at any of these scenarios, you should have a look at the [basic configuration guide](Installation) for RubyCAS-Server. The various configurations described below assume that you already have a basic RubyCAS-Server up and running and are ready to start thinking about how to integrate it with other applications and services.
 
 # Scenarios
 
@@ -28,13 +28,13 @@ You will need:
 
 ##### RubyCAS-Server Configuration
 
-The standard configuration described in the HowToConfigure guide more or less covers everything you need here.
+The standard configuration described in the [installation guide](Installation) more or less covers everything you need here.
 
 The default webrick server is probably good enough, unless you expect the CAS server to receive heavy traffic (i.e. you are in a large organization, with thousands of users). If performance is an issue, have a look at the Apache + Passenger configuration discussed in *Scenario 2: Public Website*.
 
 Since under this scenario our user database is stored in Active Directory, we will use the ActiveDirectoryLDAP authenticator. An example of an AD authenticator configuration is provided in the default RubyCAS-Server configuration. Uncomment this and modify it for your needs. You should create a basic user account in AD for the CAS server, and provide the username and password in the configuration. RubyCAS-Server needs this account to log in to the AD LDAP serve, in order to validate any given user credentials.
 
-Your websites to be protected by CAS should be configured as described in the HowToConfigure guide. Be sure that the appropriate CAS filters are enacted for all content that needs to be protected. For example, in Rails this means adding the CAS filter to your base ApplicationController. In PHP, it means including the phpCAS code at the top of every page.
+Your websites to be protected by CAS should be configured as described in the [installation guide](Installation). Be sure that the appropriate CAS filters are enacted for all content that needs to be protected. For example, in Rails this means adding the CAS filter to your base ApplicationController. In PHP, it means including the phpCAS code at the top of every page.
 
 
 ## Scenario 2: Public Website with High Load and/or Optional Authentication
@@ -42,10 +42,20 @@ Your websites to be protected by CAS should be configured as described in the Ho
 Your web application(s) are publicly accessible by anonymous users, but on the homepage you want to provide a Login link allowing members to authenticate with CAS. Once authenticated, users should see a customized version of the home page (for example with a "Hello, John Smith!" message). Some areas should also require CAS authentication (i.e. no anonymous access).
 
 #### Optional Authentication with CAS Gatewaying
-Have a look at Scenario 1 above and the HowToConfigure guide for general info on setting up the CAS server and CAS client. The only difference here has to do with how you set up the CAS client. Namely, we will use CAS' "gateway" mechanism, which makes authentication optional.
+
+Have a look at **Scenario 1** above and the [installation guide](Installation) for general info on setting up the CAS server and CAS client. The only difference here has to do with how you set up the CAS client. Namely, we will use CAS' "gateway" mechanism, which makes authentication optional.
 
 When you come to configuring the CAS client, you'll want to use the gateway option. For a Rails application, you would do something like the following:
 
+##### Rails 3 and later (using rubycas-client-rails)
+```ruby
+class MyController < ApplicationController
+  before_filter RubyCAS::GatewayFilter, :only => :index
+  before_filter RubyCAS::Filter, :except => :index
+end
+```
+
+##### Rails 2.x
 ```ruby
 class MyController < ApplicationController
   before_filter CASClient::Frameworks::Rails::GatewayFilter, :only => :index
@@ -53,9 +63,9 @@ class MyController < ApplicationController
 end
 ```
 
-Now the 'index' action will be protected by the CAS GatewayFilter. All other actions will be handled by the normal CAS Filter.
+Now the 'index' action will be protected by the CAS `GatewayFilter`. All other actions will be handled by the normal CAS Filter.
 
-With the GatewayFilter, if the incoming user already has an open CAS session, this will be detected and the filter will set session[:cas_user] to the user's CAS username. If they do not yet have an open CAS session, they will still be allowed through but session[:cas_user] will be nil.
+With the `GatewayFilter`, if the incoming user already has an open CAS session, this will be detected and the filter will `set session[:cas_user]` to the user's CAS username. If they do not yet have an open CAS session, they will still be allowed through but `session[:cas_user]` will be `nil`.
 
 You'll also want to provide some sort of "Login" link that users can click on to authenticate themselves. Here's how to do it in a Rails view:
 
