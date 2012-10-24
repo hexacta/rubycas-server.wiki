@@ -7,7 +7,7 @@
 
 ## Installation & Usage
 
-**See the [[Quick Start]] page to get up and running quickly.**
+**➭ See the [[Quick Start]] page to get up and running quickly.**
 
 RubyCAS-Server is a Rack-based Sinatra app.
 Install Bundler: 
