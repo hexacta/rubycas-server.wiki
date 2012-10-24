@@ -1,4 +1,3 @@
-
 ## Server Requirements
 * Ruby 1.8.7 or newer
 * RubyGems
@@ -7,6 +6,9 @@
 * A Unix-like OS
 
 ## Installation & Usage
+
+**See the [[Quick Start]] page to get up and running quickly.**
+
 RubyCAS-Server is a Rack-based Sinatra app.
 Install Bundler: 
 
