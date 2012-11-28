@@ -22,5 +22,5 @@ h3. FAQ:
 
 h3. Contribute:
 
-* Source code
+* "Source code":wiki/Contribute-source-code
 * Translation
