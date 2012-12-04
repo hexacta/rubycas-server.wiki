@@ -23,7 +23,7 @@ You will need:
 
 * RubyCAS-Server
 * A basic SSL certificate for your RubyCAS-Server
-* CAS client libraries for all of your client applications (RubyCAS-Client for Rails, phpCAS for PHP, etc.; see http://www.ja-sig.org/products/cas/client/index.html).
+* CAS client libraries for all of your client applications (RubyCAS-Client for Rails, phpCAS for PHP, etc.; see http://www.jasig.org/cas/client-integration).
 * Note that it is perfectly fine for your CAS server and your CAS-protected web applications to reside on the same server machine.
 
 ##### RubyCAS-Server Configuration
