@@ -11,7 +11,7 @@
 7. Run `bundle install`
 8. `bundle exec rubycas-server -c config.yml`
 
-Your RubyCAS-Server should now be running. Once you've confirmed that everything looks good, try switching to a [Passenger](http://www.modrails.com/) deployment. You should be able to point Apache (or whatever) to the `rubycas-server/public` directory, and everything should just work.
+Your RubyCAS-Server should now be running. Once you've confirmed that everything looks good, try switching to a [Passenger](https://www.phusionpassenger.com/) deployment. You should be able to point Apache (or whatever) to the `rubycas-server/public` directory, and everything should just work.
 
 Additional installation and configuration help is available on the **[[Installation]]**. 
 
