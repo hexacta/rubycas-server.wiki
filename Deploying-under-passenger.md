@@ -22,7 +22,7 @@ Listen 443
   SSLEngine On
   SSLCertificateFile /etc/apache2/ssl.crt/example.pem
 
-  RailsAutoDetect off
+  RailsAutoDetect off  #Take this off if you use passenger > 4.0.0
 
   DocumentRoot /srv/www/rubycas-server/public
 
