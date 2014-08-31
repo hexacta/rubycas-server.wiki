@@ -1,4 +1,4 @@
-RubyCAS-Server is an implementation of the server-end of [JA-SIG's CAS](http://www.jasig.org/cas/about), providing a cross-domain single sign-on solution for web applications.
+RubyCAS-Server is an implementation of the server-end of [JA-SIG's CAS](https://www.apereo.org/cas/protocol), providing a cross-domain single sign-on solution for web applications.
 
 ## RubyCAS-Server gives you:
 * A stand-alone central login page where the user enters their credentials (i.e. their username and password).
