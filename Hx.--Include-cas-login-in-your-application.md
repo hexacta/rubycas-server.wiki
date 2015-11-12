@@ -1,7 +1,7 @@
 LEGACY
 
 1. Add 'rubycas-client' to your Gemfile.
-2. Add the helpers file 'cas_helpers.rb'.
+2. In your config.ru file add require `'rack/cas'`.
 3. In your .env file set APP_KEY with the application group name
 4. In your .env file add these environment variables: TICKET_STORE_DIR, CAS_BASE_URL
 5. Add this to your application: <br>
@@ -13,15 +13,15 @@ LEGACY
 
 NEW
 1. Add 'rack-cas' to your Gemfile.
-2. In your config.ru file add require `'rack/cas'`
+2. Add the helpers file 'cas_helpers.rb'.
 3. In your config.ru file add these two lines: <br>
     use Rack::Session::Cookie, :key => "<application_group_name>", :secret => '<super_secret_key>'
     use Rack::CAS, server_url: '<cas_server_base_url>'
-4. Add this to your application: <br>
+4.  Add this to your application: <br>
     `require 'rack-cas'`
     `...`
     `before do` <br>
         ` halt 401 unless request.session['cas'] and request.session['cas']['user']` <br>
     `end` <br>
 RackCAS capture the 401 request and redirect to your CAS Server login page.
-5. Logout (?)
+5. logout (?).
